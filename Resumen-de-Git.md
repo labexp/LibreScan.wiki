@@ -1,3 +1,7 @@
+###
+Con nuestra cuenta de GitHub le damos Fork al repositorio.
+
+
 ###Agregar el upstream
 * git remote add upstream URL
 
