@@ -3,7 +3,7 @@ Con nuestra cuenta de GitHub le damos Fork al repositorio.
 
 
 ###Agregar el upstream
-* git remote add upstream URL
+* git remote add upstream URL (El que se forkeó).
 
 ### Agregar y modificar archivos
 * git add archivo
