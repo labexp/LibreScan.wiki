@@ -12,3 +12,5 @@
 ### Bajar cosas del upstream y actualizar el repositorio local
 * git fetch upstream
 * git merge upstream/master.
+
+PDF con resumen de los comandos más utilizados--- https://www.dropbox.com/s/scgdequx0ykwn0e/GitHub-Resumen.pdf?dl=0
