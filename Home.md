@@ -1,1 +1,1 @@
-Welcome to the Maescan wiki!
+Welcome to the Librescan wiki!
