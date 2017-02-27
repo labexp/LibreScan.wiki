@@ -1,0 +1,13 @@
+Dentro de la carpeta de un proyecto de LibreScan usted podrá en contra la siguiente organización:
+
+
+ 1. **Un archivo out.pdf:** El cual es el pdf ya final, después de haber procesado las imagines.
+ 2. **Un archivo oculto .pics.ls:** Es un archivo que contiene el nombre de cada una de las imágenes, una en cada linea del documento. El primer nombre corresponde con la primer fotografía. Así en un futuro este documento se podría utilizar para insertar fotografías entre otras previamente tomadas.
+ 3. **Un archivo oculto .toDelete.ls:** Es un archivo el cual contiene el nombre de las fotografías que se van a eliminar al finalizar el escaneo.
+ 4.  **Un archivo oculto .projectConfig.yalm: **  Es un archivo el cual contiene toda la configuración del proyecto.
+ 5.  **Una carpeta raw: **  Esta carpeta contiene las imágenes originales tomadas por las cámaras(las .jpg).
+ 6. **Una carpeta processed:**  Dentro de esta carpeta encontrará: 
+ 6.1 **Una serie de archivos:** unos archivos .hocr y otros .tif, por cada una de las fotografías originales van a haber uno .tif y otro .hocr.
+ 6.2 **Una carpeta cache:** Dentro de ella hay otras dos carpetas:
+ 6.2.3 **speckles:** Esta es una carpeta generada por la herramienta scantailor, la cual no fue creada por LibreScan.
+ 6.2.4 **thumbs:** En esta carpeta se encuentran unas imágenes .png que son más pequeñas que las fotografías originales y otras imágenes .png también correspondientes a las .tif.
